@@ -3,10 +3,6 @@ comments: true
 hide:
   - navigation
 tags:
-  - RH
-  - Gestão de Pessoas
-  - Recursos Humanos
-  - Novo
   - MGS
 ---
 
