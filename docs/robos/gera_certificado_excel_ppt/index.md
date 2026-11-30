@@ -71,4 +71,4 @@ Essa automatização foi feita baseada no vídeo <a href= "https://www.youtube.c
 
 [^1]: Não delete as caixas de "Nome completo"; "Nome do evento"; "Qte de horas" e "Data completa". Essas caixas estão interligadas com o excel e, por isso, podem ser movimentadas no slide, não podem ser deletadas. Os demais textos do slide podem ser alterados ou removidos. 
 
-[^2]: No local indicado, copie e cole o caminho do modelo do ppt e o caminho da pasta onde os certificados serão inseridos. Na tabela, preencha somente os nomes completos dos participantes, o nome do evento, a quantidade de horas e a data completa. Mantenha a quantidade de horas com a palavra "horas". Mantenha a data com o formato __dia__ de __mês__ de __ano__
+[^2]: No local indicado, cole o caminho do modelo do ppt e o caminho da pasta onde os certificados serão inseridos. Na tabela, preencha os nomes completos dos participantes, o nome do evento, a quantidade de horas e a data completa. Mantenha a quantidade de horas com a palavra "horas". Mantenha a data com o formato __dia__ de __mês__ de __ano__
