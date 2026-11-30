@@ -11,9 +11,9 @@ tags:
 
 ## Informações gerais
 
-| **Desenvolvedor**| Isabela Romancini  |
+| **Desenvolvedor**| Núcleo de Desenvolvimento de Soluções em Inovação e Inteligência Artificial |
 | ----------- | ------------------------------------ |
-| **E-mail**       | isabela.romancini@planejamento.mg.gov.br|
+| **E-mail**       | escritorio@planejamento.mg.gov.br|
 | **Ferramenta**    | Excel com VBA e Power Point |
 | **Versão Excel**    | 2016 ou superior |
 
