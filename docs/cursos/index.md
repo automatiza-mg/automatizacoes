@@ -23,4 +23,4 @@ Este acervo é atualizado continuamente. Explore os materiais disponíveis, apro
 [Curso sobre inovação]()
 
 ### 2. Guias
-<a href="assets/cartilha-ia-lgpd-v1.pdf" download="cartilha-ia-lgpd-v1">Cartilha sobre IA e LGPD</a>
+<a href="assets/cartilha-ia-lgpd-v1-publicacao.pdf" download="cartilha-ia-lgpd">Cartilha sobre IA e LGPD</a>
