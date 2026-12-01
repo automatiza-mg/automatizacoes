@@ -24,29 +24,27 @@ tags:
 
 <div class="grid" markdown>
 
-:fontawesome-solid-1: Baixe o <a href="assets/1.%20loga%20no%20ponto%20digital.txt" download="1. loga no ponto digital.txt">código fonte</a>.
+:fontawesome-solid-1: Baixe o <a href="assets/cod_login_ponto_digital.txt" download="Código robô - loga no ponto digital.txt">__código fonte__</a>.
 { .card }
 
-:fontawesome-solid-2: Abra o arquivo baixado.
+:fontawesome-solid-2: __Abra__ o arquivo baixado.
 { .card }
 
-:fontawesome-solid-3: Copie o conteúdo com ++ctrl+a++ e, depois, ++ctrl+c++.
+:fontawesome-solid-3: __Copie__ o conteúdo com ++ctrl+a++ e, depois, ++ctrl+c++.
 { .card }
 
-:fontawesome-solid-4: Abra um novo fluxo no Power Automate Desktop.
+:fontawesome-solid-4: Abra um __novo fluxo__ no Power Automate Desktop.
 { .card }
 
-:fontawesome-solid-5: Cole o conteúdo copiado no passo 2.
+:fontawesome-solid-5: __Cole__ o conteúdo copiado no passo 2.
 { .card }
 
-:fontawesome-solid-6: Crie a variável de entrada `login_ponto`.
+:fontawesome-solid-6: Crie a __variável de entrada__ `login_ponto`.
 { .card }
 
-:fontawesome-solid-7: Crie a variável de entrada `senha_ponto`[^1].
+:fontawesome-solid-7: Crie a __variável de entrada__ `senha_ponto`e marque-a como __confidencial__.
 { .card }
 
 </div>
 
 --8<-- "docs/overrides/partials/modelo_robo/ajuda.md"
-
-[^1]: Marcar variável senha como confidencial
