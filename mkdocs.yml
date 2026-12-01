@@ -39,7 +39,8 @@ nav:
       - Respostas às demandas do Cofin: projetos/seplag/mentoria
   - Rede Automatiza.MG: 
     - rede/index.md
-  - Curso: https://ead.planejamento.mg.gov.br/course/view.php?id=10
+  - Cursos:
+    - cursos/index.md
   - Blog:
     - blog/index.md
   - Termos de uso: robos/termos_uso.md
