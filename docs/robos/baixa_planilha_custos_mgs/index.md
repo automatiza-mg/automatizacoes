@@ -21,7 +21,32 @@ tags:
 - [x] Faz login no portal do cliente da MGS, navega até a página que contém as planilhas de custo (PDF) e planilha de detalhamento de custos (Excel) e faz o download delas.
 - [x] Desative as ações 41, 42, 51 e 52 caso seu computador não esteja configurado para escolher o nome dos arquivos baixados.
 
---8<-- "\robos\00_baixa_planilha_de_custos_e_detalhamento_de_custos_da_mgs\assets\requisitos_montando_seu_proprio_robo_fx.md"
+## Pré-requisitos
+
+<div class="grid" markdown>
+
+:material-play-circle: __Power Automate__ na [versão correta](#informacoes-gerais)
+{ .card }
+
+:fontawesome-brands-chrome: __Chrome__ como navegador
+{ .card }
+
+:simple-gitextensions:  __Extensão Chrome__ para [Power Automate](https://chromewebstore.google.com/detail/microsoft-power-automate/ljglajjnnkapghbckkcmodicjhacbfhk) ativada.
+{ .card }
+
+:material-play-circle: __PowerFX ativado.__
+{ .card }
+
+
+</div>
+
+## Montando o seu robô
+
+Este é um **protótipo de robô**.
+Entenda seu funcionamento e, caso precise, ajuste-o às suas necessidades.
+
+Para dar vida a ele:
+
 
 <div class="grid" markdown>
 
