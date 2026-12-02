@@ -13,7 +13,7 @@ tags:
 
 | Campo | Informação |
 | --- | --- |
-| **Autor** | Francisco |
+| **Autor** | Francisco Junior |
 | **Contato do autor** | francisco.junior@fjp.mg.gov.br |
 | **Órgão/Entidade** | FJP |
 | **Ferramentas** | Power Automate Desktop |
@@ -24,27 +24,17 @@ tags:
 
 <div class="grid" markdown>
 
-:fontawesome-solid-1: Baixe o __[código fonte](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/Inser%C3%A7%C3%A3o_de_novos_robos/docs/robos/loga_ponto_digital/assets/cod_login_ponto_digital.txt)__.
+[:fontawesome-solid-1: :octicons-copy-16: __Copie o código do robô__](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/Inser%C3%A7%C3%A3o_de_novos_robos/docs/robos/loga_ponto_digital/assets/cod_login_ponto_digital.txt)[^1] e cole em um novo fluxo Power Automate Desktop.
 { .card }
 
-:fontawesome-solid-2: __Abra__ o arquivo baixado.
+:fontawesome-solid-2: Crie a __variável de entrada__ `login_ponto`.
 { .card }
 
-:fontawesome-solid-3: __Copie__ o conteúdo com ++ctrl+a++ e, depois, ++ctrl+c++.
-{ .card }
-
-:fontawesome-solid-4: Abra um __novo fluxo__ no Power Automate Desktop.
-{ .card }
-
-:fontawesome-solid-5: __Cole__ o conteúdo copiado no passo 2.
-{ .card }
-
-:fontawesome-solid-6: Crie a __variável de entrada__ `login_ponto`.
-{ .card }
-
-:fontawesome-solid-7: Crie a __variável de entrada__ `senha_ponto`e marque-a como __confidencial__.
+:fontawesome-solid-3: Crie a __variável de entrada__ `senha_ponto`e marque-a como __confidencial__.
 { .card }
 
 </div>
 
 --8<-- "docs/overrides/partials/modelo_robo/ajuda.md"
+
+[^1]: Na nova aba que será aberta, basta apertar ++ctrl+a++ para selecionar todo código e ++ctrl+c++ para copiar.
