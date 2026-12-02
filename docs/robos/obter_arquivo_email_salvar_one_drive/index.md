@@ -20,7 +20,21 @@ tags:
 - [x] Sempre que um e-mail é enviado para sua caixa de entrada, a automação obtém todos os anexos do e-mail
 - [x] Envia os anexos para uma pasta previamente definida no OneDrive.
 
---8<-- "docs\robos\obter_arquivo_email_salvar_one_drive\assets\requisitos_montando_seu_proprio_robo_web.md"
+## Pré-requisitos
+
+<div class="grid" markdown>
+
+:material-play-circle: Conta __Microsoft__ para uso do Power Automate Web e OneDrive 
+{ .card }
+
+</div>
+
+## Montando o seu robô
+
+Este é um **protótipo de robô**.
+Entenda seu funcionamento e, caso precise, ajuste-o às suas necessidades.
+
+Para dar vida a ele:
 
 <div class="grid" markdown>
 
