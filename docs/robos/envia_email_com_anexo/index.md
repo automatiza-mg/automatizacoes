@@ -31,7 +31,7 @@ tags:
 :fontawesome-solid-1: <a href="assets/planilha_categorias_modelo.xlsx" download="planilha_categorias_modelo.xlsx">__Baixe a planilha de exemplo__</a>. 
 { .card }
 
-:fontawesome-solid-2: __Baixe__ o <a href="assets/cod_envia_email_com_planilha_determinada_categoria.txt" download="Código envia e-mail com planilha de determinada categoria.txt">código fonte</a>.
+:fontawesome-solid-2: __Baixe__ o [código fonte](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/Inser%C3%A7%C3%A3o_de_novos_robos/docs/robos/envia_email_com_anexo/assets/cod_envia_email_com_planilha_determinada_categoria.txt).
 { .card }
 
 :fontawesome-solid-3: __Abra__ o arquivo baixado.
