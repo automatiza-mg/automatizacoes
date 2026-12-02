@@ -24,7 +24,7 @@ tags:
 
 <div class="grid" markdown>
 
-:fontawesome-solid-1: Baixe o <a href="assets/cod_login_ponto_digital.txt" download="Código robô - loga no ponto digital.txt">__código fonte__</a>.
+:fontawesome-solid-1: Baixe o __[código fonte](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/Inser%C3%A7%C3%A3o_de_novos_robos/docs/robos/loga_ponto_digital/assets/cod_login_ponto_digital.txt)__.
 { .card }
 
 :fontawesome-solid-2: __Abra__ o arquivo baixado.
