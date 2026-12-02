@@ -18,9 +18,9 @@ Este acervo é atualizado continuamente. Explore os materiais disponíveis, apro
 
 [Curso de IA e LGPD](https://ead.planejamento.mg.gov.br/course/view.php?id=95)
 
-[Curso básico de Power Automate Web - em breve!]()
+[Curso básico de Power Automate Web - *em breve!*]()
 
-[Curso sobre inovação - em breve!]()
+[Curso sobre inovação - *em breve!*]()
 
 ### 2. Guias
 <a href="assets/cartilha-ia-lgpd-v1-publicacao.pdf" download="cartilha-ia-lgpd">Cartilha sobre IA e LGPD</a>
