@@ -1,0 +1,62 @@
+# Para a variável colunacategoria_planilhageral, use a ordem numerica para definir as colunas
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> Início
+**REGION Definir regras destinatario para categorias
+# Regras de envio. Adicione a categoria na primeira coluna e o destinatário na segunda coluna.
+Variables.CreateNewDatatable InputTable: { ^['Categoria', 'email'], [$'''Categoria A''', $'''pessoa1@email.com'''], [$'''Categoria B''', $'''pessoa2@email.com'''], [$'''Categoria C''', $'''pessoa3@email.com'''], [$'''Categoria D''', $'''pessoa4@email.com'''] } DataTable=> tab_regras_categoria_email
+**ENDREGION
+**REGION Execução
+**REGION Etapa intermediária
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: caminhoexcel_planilhageral Visible: True ReadOnly: False UseMachineLocale: False Instance=> instanciaexcel_planilhamestra
+Excel.GetFirstFreeRowOnColumn Instance: instanciaexcel_planilhamestra Column: colunacategoria_planilhageral FirstFreeRowOnColumn=> linha_primeiralinhalivre
+Excel.GetFirstFreeColumnRow Instance: instanciaexcel_planilhamestra FirstFreeColumn=> coluna_livre
+Excel.ReadFromExcel.ReadCells Instance: instanciaexcel_planilhamestra StartColumn: colunacategoria_planilhageral StartRow: 1 EndColumn: colunacategoria_planilhageral EndRow: linha_primeiralinhalivre GetCellContentsMode: Excel.GetCellContentsMode.FormattedTextValues FirstLineIsHeader: True RangeValue=> tab_categoria
+Excel.ReadFromExcel.ReadCells Instance: instanciaexcel_planilhamestra StartColumn: $'''a''' StartRow: 1 EndColumn: coluna_livre EndRow: linha_primeiralinhalivre GetCellContentsMode: Excel.GetCellContentsMode.FormattedTextValues FirstLineIsHeader: False RangeValue=> dados_planilhamestra
+Variables.DeleteEmptyRowsFromDataTable DataTable: tab_categoria
+Variables.DeleteDuplicateRowsFromDataTable DataTable: tab_categoria
+**ENDREGION
+/# Para cada categoria presente na planilha, 
+Copiar suas respectivas linhas, colar em uma nova planilha e salvar.
+Ao final, enviar e-mail para o destinatário definiddo com a planilha em anexo#/
+LOOP FOREACH categoria IN tab_categoria
+    SET categoria TO categoria[0]
+    Variables.FilterDataTable DataTable: tab_regras_categoria_email FilterParameters: { ^['RULE', 'COLUMN', 'OPERATOR', 'VALUE'], [$'''''', $'''categoria''', $'''Equal''', categoria] } MatchCase: True FilteredDataTable=> tabeladedados_filtradaporcategoria
+    Excel.FilterCellsFromExcel.FilterAdvancedWorksheet Instance: instanciaexcel_planilhamestra Column: colunacategoria_planilhageral AdvancedFilterFirstConditionOperator: Excel.FilterConditionOperator.Equal AdvancedFilterFirstConditionValue: categoria AdvancedFilterSecondConditionOperator: Excel.FilterConditionOperator.None AdvancedFilterSecondConditionValue: $'''''' AdvancedFilterLogicalOperator: Excel.FilterLogicalOperator.IsOr
+    DISABLE Excel.FilterCellsFromExcel.FilterAdvancedWorksheet Instance: instanciaexcel_planilhamestra Column: colunacategoria_planilhageral AdvancedFilterFirstConditionOperator: Excel.FilterConditionOperator.Equal AdvancedFilterFirstConditionValue: categoria AdvancedFilterSecondConditionOperator: Excel.FilterConditionOperator.Contains AdvancedFilterSecondConditionValue: $'''Professor - nome''' AdvancedFilterLogicalOperator: Excel.FilterLogicalOperator.IsOr
+    Excel.GetFirstFreeRowOnColumn Instance: instanciaexcel_planilhamestra Column: colunacategoria_planilhageral FirstFreeRowOnColumn=> linha_primeiralinhalivre
+    Excel.CopyCellsFromExcel.CopyCells Instance: instanciaexcel_planilhamestra StartColumn: $'''a''' StartRow: 1 EndColumn: coluna_livre - 1 EndRow: linha_primeiralinhalivre
+    Excel.LaunchExcel.LaunchUnderExistingProcess Visible: True UseMachineLocale: False Instance=> instanciaexcel_dadoscopiados
+    Excel.PasteCellsToExcel.Paste Instance: instanciaexcel_dadoscopiados
+    Excel.ResizeColumnsOrRows.AutofitRangeOfColumns Instance: instanciaexcel_dadoscopiados StartColumn: $'''A''' EndColumn: $'''N'''
+    Excel.CloseExcel.CloseAndSaveAs Instance: instanciaexcel_dadoscopiados DocumentFormat: Excel.ExcelFormat.FromExtension DocumentPath: $'''%caminhopasta_salvarplanilhasindividuais%\\%categoria%'''
+    Excel.ClearFilterFromExcel.ClearFilterWorksheet Instance: instanciaexcel_planilhamestra
+    File.ConvertToBinary File: $'''%caminhopasta_salvarplanilhasindividuais%\\%categoria%.xlsx''' BinaryData=> arquivo_convertidoparabinario
+    @@'emailMessage/Sensitivity': ''
+@@connectionDisplayName: 'Cr88969_shared_office365_84825a35'
+External.InvokeCloudConnector Connection: 'd20793c5-f935-45a1-aafd-59e8f091cb72' ConnectorId: '/providers/Microsoft.PowerApps/apis/shared_office365' OperationId: 'SendEmailV2' @'emailMessage/To': tabeladedados_filtradaporcategoria[0][1] @'emailMessage/Subject': $'''Assunto''' @'emailMessage/Body': $'''conteudo''' @'emailMessage/Attachments': [{ 'Name': $'''%categoria%.xlsx''', 'ContentBytes': arquivo_convertidoparabinario }]
+END
+**ENDREGION
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> Fim
+DateTime.Subtract FromDate: Fim SubstractDate: Início TimeUnit: DateTime.DifferenceTimeUnit.Minutes TimeDifference=> aa_duraçãototal
+
+# [ControlRepository][PowerAutomateDesktop]
+
+{
+  "ControlRepositorySymbols": [],
+  "ImageRepositorySymbol": {
+    "Repository": "{\r\n  \"Folders\": [],\r\n  \"Images\": [],\r\n  \"Version\": 1\r\n}",
+    "ImportMetadata": {},
+    "Name": "imgrepo"
+  },
+  "ConnectionReferences": [
+    {
+      "ConnectorId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+      "DisplayName": "Cr88969_shared_office365_84825a35",
+      "InternalId": "d20793c5-f935-45a1-aafd-59e8f091cb72",
+      "IsDisabled": false,
+      "LogicalName": "Cr88969_shared_office365_84825a357b404cc9a80c0462efc28663",
+      "IsEmbedded": false,
+      "ConnectionName": "cbd4327c9d164a5c966939eccb1cf83c",
+      "ConnectionDisplayName": "cristian.pereira@planejamento.mg.gov.br"
+    }
+  ]
+}
