@@ -58,7 +58,7 @@ Para dar vida a ele:
 :fontawesome-solid-4: :material-microsoft-excel: __Preencha os dados da planilha de excel__ sem alterar ou excluir colunas. Mantenha o formato das informaçoes [^2].
 { .card }
 
-:fontawesome-solid-5: :material-microsoft-excel: __Clique no botão 'Gerar Certificados'__.
+:fontawesome-solid-5: :material-microsoft-excel: Clique no botão __'Gerar Certificados'__.
 { .card }
 
 
@@ -66,6 +66,7 @@ Para dar vida a ele:
 
 ##Informações extras
 Essa automatização foi feita baseada no vídeo <a href= "https://www.youtube.com/watch?v=NXJvP0JAvlw"> __Como Integrar o Excel com o PowerPoint - Gerador de Certificados"__</a>
+
 
 --8<-- "docs/overrides/partials/modelo_robo/ajuda.md"
 
