@@ -7,7 +7,7 @@ tags:
   
 ---
 
-# Loga no ponto digital
+# Loga no Ponto Digital
 
 ## Informações gerais
 
