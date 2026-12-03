@@ -1,0 +1,11 @@
+WebAutomation.LaunchChrome.LaunchChromeCloseDialog Url: $'''https://www.pontodigital.mg.gov.br/''' WindowState: WebAutomation.BrowserWindowState.Maximized ClearCache: False ClearCookies: False WaitForPageToLoadTimeout: 60 Timeout: 60 PiPUserDataFolderMode: WebAutomation.PiPUserDataFolderModeEnum.AutomaticProfile TargetDesktop: $'''{\"DisplayName\":\"Computador local\",\"Route\":{\"ServerType\":\"Local\",\"ServerAddress\":\"\"},\"DesktopType\":\"local\"}''' BrowserInstance=> ponto
+# Aguarda carregamento da página.
+WAIT (WebAutomation.WaitForWebPageContent.WebPageToContainText BrowserInstance: ponto Text: $'''Entre no sistema''')
+WAIT 1
+# Faz o login no Ponto
+MouseAndKeyboard.SendKeys.FocusAndSendKeys TextToSend: $'''{Tab}{Tab}{Tab}{Tab}%login_ponto%{Tab}%senha_ponto%{Return}''' DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False
+# Aguarda carregamento da página.
+WAIT (WebAutomation.WaitForWebPageContent.WebPageToContainText BrowserInstance: ponto Text: $'''Calendário''')
+UIAutomation.FocusWindow.FocusByInstanceOrHandle WindowInstance: ponto
+MouseAndKeyboard.SendKeys.FocusAndSendKeys TextToSend: $'''{Escape}''' DelayBetweenKeystrokes: 0 SendTextAsHardwareKeys: True
+WAIT 1
