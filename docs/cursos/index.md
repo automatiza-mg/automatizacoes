@@ -14,7 +14,7 @@ Este acervo é atualizado continuamente. Explore os materiais disponíveis, apro
 
 
 ### 1. Cursos online
-[Curso básico de Power Automate Desktop](https://ead.planejamento.mg.gov.br/course/view.php?id=10)
+[Curso básico de Power Automate Desktop](https://ead.planejamento.mg.gov.br/course/view.php?id=94)
 
 [Curso de IA e LGPD](https://ead.planejamento.mg.gov.br/course/view.php?id=95)
 
