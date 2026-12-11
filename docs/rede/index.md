@@ -146,6 +146,19 @@ Aqui você encontra reunidas as principais informações sobre a <span style='co
     1. <a href="https://coordenacao-de-informacao-fhemig.github.io/rede-automatiza/" download="Ana Clara Mendes Rezende">Apresentação **Ana Clara Mendes Rezende** (GCI - FHEMIG) - Automação do Monitoramento de Indicadores Contratuais</a>
     2. <a href="https://henriquesiqr.github.io/apresentacoes/#/" download="Henrique Siqueira Ribeiro">Apresentação **Henrique Siqueira Ribeiro** (SISMID - Sejusp) - Utilizando Python para automatização de rotinas de dados</a>
     3. <a href="assets/20260624_isabellefernandes.html" download="Isabelle Fernandes de Oliveira Sannier">Apresentação **Isabelle Fernandes de Oliveira Sannier** (GPGS - FHEMIG) - Casos práticos de utilização da linguagem R</a>
-    3. <a href="assets/20260624_felipefelix.pdf" download="Felipe Felix Souza dos Santos">Apresentação **Felipe Felix Souza dos Santos** (Automatiza.MG - Seplag) - Como Go ajudou a construir a Fila da Aposentadoria</a>
+    4. <a href="assets/20260624_felipefelix.pdf" download="Felipe Felix Souza dos Santos">Apresentação **Felipe Felix Souza dos Santos** (Automatiza.MG - Seplag) - Como Go ajudou a construir a Fila da Aposentadoria</a>
+
+</div>
+
+<div class="grid cards card-border-radius" markdown>
+
+- <p class="text-larger" markdown>__Encontro de um ano da Rede Automatiza.MG__</p>
+
+    1. <a href="assets/20261201_gabrielasiqueira.pdf" download="Gabriela Siqueira">Apresentação **Gabriela Siqueira** (Ouvidoria Geral do Estado de Minas Gerais - OGE) - IA no registro das manifestações na OGE</a>
+    2. <a href="assets/20261201_alvimartito.pdf" download="Alvimar Tito">Apresentação **Alvimar Tito** (SCPMSO - Seplag) - Automatização da Perícia médica</a>
+    3. <a href="assets/20261201_marcusvinicius.pdf" download="Marcus Vinicius de Souza">Apresentação **Marcus Vinicius de Souza** (DCCTA - Seplag) - Automatização da Aposentadoria</a>
+    4. <a href="assets/20261201_pvc.pdf" download="Pedro Vinicius Campos">Apresentação **Pedro Vinicius Campos** (STE - SEF) - Projeto STEFAN</a>
+    5. <a href="assets/20261201_yanvieira.pdf" download="Yan Vieira">Apresentação **Yan Vieira** (Automatiza.MG - Seplag) - Rede Automatiza.MG</a>
+    4. <a href="assets/20261201_luannaroncaratti.pdf" download="Luanna Roncaratti">Apresentação **Luanna Roncaratti** (Banco Interamericano de Desenvolvimento - BID) - Casos de uso de Intelig~encia Artificial nos governos estaduais</a>
 
 </div>
