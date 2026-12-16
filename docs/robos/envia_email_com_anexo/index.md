@@ -29,7 +29,7 @@ tags:
 :fontawesome-solid-1: <a href="assets/planilha_categorias_modelo.xlsx" download="planilha_categorias_modelo.xlsx">__Baixe a planilha de exemplo__</a>. 
 { .card }
 
-[:fontawesome-solid-2: :octicons-copy-16: __Copie o código do robô__](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/Inser%C3%A7%C3%A3o_de_novos_robos/docs/robos/envia_email_com_anexo/assets/cod_envia_email_com_planilha_determinada_categoria.txt)[^1] e cole em um novo fluxo Power Automate Desktop.
+:fontawesome-solid-2: :octicons-copy-16: [__Copie o código do robô__](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/main/docs/robos/envia_email_com_anexo/assets/cod_envia_email_com_planilha_determinada_categoria.txt)[^1] e cole em um novo fluxo Power Automate Desktop.
 { .card }
 
 :fontawesome-solid-3: __Crie a variável__ `caminhoexcel_planilhageral` com o caminho da planilha mestra excel [^2]
