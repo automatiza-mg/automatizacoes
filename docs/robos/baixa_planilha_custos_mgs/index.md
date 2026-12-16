@@ -50,7 +50,7 @@ Para dar vida a ele:
 
 <div class="grid" markdown>
 
-[:fontawesome-solid-1: :octicons-copy-16: __Copie o código do robô__](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/Inser%C3%A7%C3%A3o_de_novos_robos/docs/robos/baixa_planilha_custos_mgs/assets/cod_baixar_planilha_custos_mgs.txt)[^1] e cole em um novo fluxo Power Automate Desktop.
+:fontawesome-solid-1: :octicons-copy-16: [__Copie o código do robô__](https://raw.githubusercontent.com/automatiza-mg/automatizacoes/refs/heads/main/docs/robos/baixa_planilha_custos_mgs/assets/cod_baixar_planilha_custos_mgs.txt)[^1] e cole em um novo fluxo Power Automate Desktop.
 { .card }
 
 :fontawesome-solid-2: Crie a __variável de entrada__ `Login`.
