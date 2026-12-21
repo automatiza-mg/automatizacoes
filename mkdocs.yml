@@ -144,8 +144,8 @@ extra:
       name: Localização Seplag MG
       link: https://maps.app.goo.gl/At1LbwoAuxpdPEkq9
   analytics:
-    provider: google
-    property: G-60K0NGCL9R
+    ##provider: google
+    ##gitproperty: G-60K0NGCL9R
     feedback:
       title: Gostou desta página?
       ratings:
