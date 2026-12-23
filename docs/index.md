@@ -328,19 +328,6 @@ Clique [aqui](blog/posts/20231229_metricas/index.md) para mais detalhes sobre es
       [:material-email:](mailto:automatizamg@planejamento.mg.gov.br){ .lg .middle .light-red .text-larger }
     </p>
 
-- <p class="p-center" markdown>![foto_marcos](https://avatars.githubusercontent.com/u/173073486?v=4){ .lg .middle .avatar loading=lazy }</p>
-
-
-    <p class="p-center" markdown>__Marcos Vinícius__</p>
-
-    ---
-
-    <p class="p-center" markdown>Equipe Automatiza.MG.</p>
-
-    <p class="p-center" markdown>
-      [:material-email:](mailto:automatizamg@planejamento.mg.gov.br){ .lg .middle .light-red .text-larger }
-    </p>
-
 - <p class="p-center" markdown>![foto_mateus](https://avatars.githubusercontent.com/u/191279792?v=4){ .lg .middle .avatar loading=lazy }</p>
 
 
