@@ -51,3 +51,5 @@ Como referência informada pela equipe, a análise e o lançamento manual de um 
 O fluxo da ONG Ajuda foi desenvolvido no Power Automate Desktop. O código enviado para este projeto lê o resumo da página 3 e as fichas individuais a partir da página 4, extrai as imagens, registra os dados na planilha e move o PDF para a pasta de processados.
 
 O arquivo exportado deverá ser publicado após revisão das referências de conexão e dos identificadores da planilha. Caminhos locais podem precisar de configuração em cada computador.
+
+- Fluxo principal: [Main.txt](<https://raw.githubusercontent.com/automatiza-mg/biblioteca-de-robos/refs/heads/main/robos/site/semad/Rob%C3%B4%20Ajuda%20-%20c%C3%B3digo%20.txt>)

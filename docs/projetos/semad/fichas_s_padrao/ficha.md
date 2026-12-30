@@ -55,3 +55,6 @@ Como referência informada pela equipe, a análise manual de um documento pode l
 O fluxo de fichas não padronizadas foi desenvolvido no Power Automate Desktop e utiliza um script Python para preparar as imagens e as requisições à API de inteligência artificial. O retorno da API é organizado e enviado à planilha Excel. Quando uma página é bloqueada pelo filtro da API, o fluxo registra a ocorrência para tratamento manual.
 
 O código enviado contém referências a conexões e identificadores de planilha. Antes da publicação, é necessário revisar e substituir ou remover esses dados, além de confirmar que nenhum arquivo de chave ou dado de teste seja incluído.
+
+- Fluxo principal: [Fluxo_automate](<https://raw.githubusercontent.com/automatiza-mg/biblioteca-de-robos/refs/heads/main/robos/site/semad/Rob%C3%B4%20Fichas%20N%C3%A3o%20Padronizadas%20-%20c%C3%B3digo%20.txt>)
+- Fluxo em Python: [Preparação_ficha](<https://raw.githubusercontent.com/automatiza-mg/biblioteca-de-robos/refs/heads/main/robos/site/semad/preparar_requisicao_ficha.py>)
